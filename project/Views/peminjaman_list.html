@@ -1,0 +1,22 @@
+<h2>{{page_title}}</h2>
+
+<a href="index.php?entity=peminjaman&action=add" class="btn btn-primary">
+    Tambah Peminjaman
+</a>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Judul Buku</th>
+            <th>Nama Peminjam</th>
+            <th>Tanggal Pinjam</th>
+            <th>Tanggal Kembali</th>
+            <th>Status</th>
+            <th>Aksi</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{peminjaman_rows}}
+    </tbody>
+</table>

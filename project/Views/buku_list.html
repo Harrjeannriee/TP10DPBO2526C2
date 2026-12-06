@@ -1,0 +1,23 @@
+<h2>{{page_title}}</h2>
+
+{{message}}
+
+<a href="index.php?entity=buku&action=add" class="btn btn-primary">
+    Tambah Buku
+</a>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Judul Buku</th>
+            <th>Penulis</th>
+            <th>Kategori</th>
+            <th>Stok</th>
+            <th>Aksi</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{buku_rows}}
+    </tbody>
+</table>

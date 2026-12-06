@@ -1,0 +1,22 @@
+<h2>{{page_title}}</h2>
+
+{{message}}
+
+<a href="index.php?entity=peminjam&action=add" class="btn btn-primary">
+    Tambah Peminjam
+</a>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nama</th>
+            <th>Email</th>
+            <th>No. HP</th>
+            <th>Aksi</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{peminjam_rows}}
+    </tbody>
+</table>

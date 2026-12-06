@@ -1,0 +1,46 @@
+<h2>{{form_title}}</h2>
+
+<form action="{{form_action}}" method="POST">
+    <div>
+        <label for="judul">Judul Buku:</label>
+        <input
+            type="text"
+            id="judul"
+            name="judul"
+            value="{{judul}}"
+            required
+        >
+    </div>
+
+    <div>
+        <label for="penulis">Penulis:</label>
+        <input
+            type="text"
+            id="penulis"
+            name="penulis"
+            value="{{penulis}}"
+            required
+        >
+    </div>
+
+    <div>
+        <label for="id_kategori">Kategori:</label>
+        <select id="id_kategori" name="id_kategori" required>
+            {{kategori_options}}
+        </select>
+    </div>
+
+    <div>
+        <label for="stok">Stok:</label>
+        <input
+            type="number"
+            id="stok"
+            name="stok"
+            value="{{stok}}"
+            min="0"
+            required
+        >
+    </div>
+
+    <button type="submit">Simpan</button>
+</form>

@@ -1,0 +1,49 @@
+<h2>{{form_title}}</h2>
+
+<form action="{{form_action}}" method="POST">
+    <div>
+        <label for="id_buku">Buku:</label>
+        <select id="id_buku" name="id_buku" required>
+            {{buku_options}}
+        </select>
+    </div>
+
+    <div>
+        <label for="id_peminjam">Peminjam:</label>
+        <select id="id_peminjam" name="id_peminjam" required>
+            {{peminjam_options}}
+        </select>
+    </div>
+
+    <div>
+        <label for="tanggal_pinjam">Tanggal Pinjam:</label>
+        <input
+            type="date"
+            id="tanggal_pinjam"
+            name="tanggal_pinjam"
+            value="{{tanggal_pinjam}}"
+            required
+        >
+    </div>
+
+    <div>
+        <label for="tanggal_kembali">Tanggal Kembali:</label>
+        <input
+            type="date"
+            id="tanggal_kembali"
+            name="tanggal_kembali"
+            value="{{tanggal_kembali}}"
+            required
+        >
+    </div>
+
+    <div>
+        <label for="status">Status:</label>
+        <select id="status" name="status">
+            <option value="Dipinjam" {{status_dipinjam}}>Dipinjam</option>
+            <option value="Dikembalikan" {{status_dikembalikan}}>Dikembalikan</option>
+        </select>
+    </div>
+
+    <button type="submit">Simpan</button>
+</form>

@@ -5,13 +5,13 @@ Program ini merupakan sebuah program Sistem Peminjaman Buku, yaitu aplikasi berb
 Program ini memiliki empat tabel yaitu:
 1. Kategori: untuk menyimpan data kategori buku, dengan atribut id_kategori sebagai primary key dan nama_kategori.
 2. Buku: untuk menyimpan informasi dari suatu buku, dengan atribut id_buku sebagai primary key, id_kategori sebagai foreign key, judul, penulis, dan stok.
-3. Peminjam: untuk menyimpan data orang yang meminjam buku, dengan atribut id_peminjam sebagai primary key, id_peminjam, nama, email, dan no_hp.
+3. Peminjam: untuk menyimpan data orang yang meminjam buku, dengan atribut id_peminjam sebagai primary key, nama, email, dan no_hp.
 4. Peminjaman: untuk menyimpan transaksi peminjaman buku, dengan atribut id_peminjaman sebagai primary key, id_buku dan id_peminjam sebagai foreign key, serta tanggal_pinjam, tanggal_kembali, dan status.
 
 ## Relasi Antar Tabel
 1. Kategori dan Buku(1-N): satu kategori dapat memiliki banyak buku, tapi satu buku hanya dapat memiliki satu kategori. Relasi ini menggunakan id_kategori sebagai foreign key pada tabel Buku yang merujuk ke id_kategori pada tabel Kategori.
 2. Buku dan Peminjaman (1-N): satu buku dapat tercatat dalam beberapa transaksi peminjaman, tapi satu transaksi peminjaman hanya mencatat satu buku. Relasi ini menggunakan id_buku sebagai foreign key pada tabel Peminjaman yang merujuk ke id_buku pada tabel Buku.
-3. Peminjam dan Peminjaman (1-N): satu peminjam dapat melakukan beberapa transaksi peminjaman, tapi satu transaksi hanya dimiliki oleh satu peminjam. Relasi ini menggunakan id_peminjam sebagai foreign key pada tabel Peminjaman yang merujuk ke id_peminjaman pada tabel Peminjam.
+3. Peminjam dan Peminjaman (1-N): satu peminjam dapat melakukan beberapa transaksi peminjaman, tapi satu transaksi hanya dimiliki oleh satu peminjam. Relasi ini menggunakan id_peminjam sebagai foreign key pada tabel Peminjaman yang merujuk ke id_peminjam pada tabel Peminjam.
 
 ## Penerapan MVVM
 Program ini menggunaakan arsitektur Model-View-ViewModel (MVVM) dengan pembagian tiga komponen utama:
